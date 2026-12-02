@@ -10,5 +10,6 @@
     "directory": "apps/web/.open-next/assets",
     "binding": "ASSETS"
   },
+  "routes": [{ "pattern": "app-cleango.com", "custom_domain": true }],
   "observability": { "enabled": true }
 }
