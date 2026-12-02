@@ -8,7 +8,8 @@
   },
   "scripts": {
     "dev": "pnpm --filter @hushvpn/web dev",
-    "build": "pnpm --filter @hushvpn/web build",
+    "build": "pnpm --filter @hushvpn/web build:cf",
+    "preview:cf": "pnpm --filter @hushvpn/web preview:cf",
     "start": "pnpm --filter @hushvpn/web start",
     "icons:generate": "pnpm --filter @hushvpn/web icons:generate",
     "lint": "pnpm --filter @hushvpn/web lint",
