@@ -1,0 +1,12 @@
+**/*.md
+**/*.markdown
+**/node_modules/**
+**/.next/**
+**/storybook-static/**
+**/coverage/**
+**/playwright-report/**
+**/test-results/**
+**/src/icons/generated/**
+**/next-env.d.ts
+pnpm-lock.yaml
+.local/**

@@ -1,0 +1,153 @@
+{
+  "fileKey": "WD3gHIauxJh0eZJKBCKYPR",
+  "reviewedAt": "2026-11-20",
+  "assets": [
+    {
+      "path": "src/assets/icons/check.svg",
+      "figmaNodeId": "909:8891",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/close.svg",
+      "figmaNodeId": "909:8931",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/chevron-down.svg",
+      "figmaNodeId": "909:8977",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/copy.svg",
+      "figmaNodeId": "753:3259",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/plus.svg",
+      "figmaNodeId": "753:3263",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/shield.svg",
+      "figmaNodeId": "716:7139",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "public/brand/hush-logo.svg",
+      "figmaNodeId": "718:8752",
+      "kind": "brand",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "none"
+    },
+    {
+      "path": "src/assets/icons/apple.svg",
+      "figmaNodeId": "753:3417",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "public/brand/app-store.svg",
+      "figmaNodeId": "753:3421",
+      "kind": "brand",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "none"
+    },
+    {
+      "path": "public/brand/google-play.svg",
+      "figmaNodeId": "753:3434",
+      "kind": "brand",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "none"
+    },
+    {
+      "path": "src/assets/icons/account.svg",
+      "figmaNodeId": "I753:3318;753:3282",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/download.svg",
+      "figmaNodeId": "I753:3319;753:3279",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/crown.svg",
+      "figmaNodeId": "I753:3320;753:3279",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/card.svg",
+      "figmaNodeId": "I753:3321;753:3279",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "public/brand/hush-logo-dark.svg",
+      "figmaNodeId": "I753:4818;753:4746",
+      "kind": "brand",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "none"
+    },
+    {
+      "path": "src/assets/icons/phone.svg",
+      "figmaNodeId": "I753:3369;753:3297",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/menu.svg",
+      "figmaNodeId": "I753:4470;753:4464",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/receipt.svg",
+      "figmaNodeId": "753:3982",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/warning.svg",
+      "figmaNodeId": "766:8512",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/info.svg",
+      "figmaNodeId": "855:19654",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    },
+    {
+      "path": "src/assets/icons/trash.svg",
+      "figmaNodeId": "856:20020",
+      "kind": "monochrome-icon",
+      "source": "User-provided HushVPN Figma design",
+      "modifications": "monochrome strokes converted to currentColor"
+    }
+  ]
+}

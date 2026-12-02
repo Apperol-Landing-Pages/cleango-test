@@ -1,0 +1,16 @@
+.section {
+  padding-block: var(--space-22);
+}
+.heading {
+  max-width: 22ch;
+  margin-bottom: var(--space-8);
+  font-size: var(--text-section);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+@media (max-width: 40rem) {
+  .section {
+    padding-block: var(--space-12);
+  }
+}

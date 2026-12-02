@@ -1,0 +1,66 @@
+.cardMock {
+  display: grid;
+  gap: 1rem;
+}
+.cardMock div > span,
+.cardMock label,
+.cardMock p {
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+.cardMock .previewLabel {
+  color: var(--color-warning);
+}
+.mockField {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-field);
+  min-height: 3.5rem;
+  padding: 1rem;
+  margin-top: 0.5rem;
+  color: var(--color-text-muted);
+  background: var(--color-background);
+}
+.mockColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+.cardMock label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pageFeedback {
+  position: fixed;
+  z-index: var(--z-header);
+  top: max(1rem, env(safe-area-inset-top));
+  inset-inline: 1rem;
+  width: fit-content;
+  max-width: calc(100% - 2rem);
+  color: var(--color-text);
+  font-size: 0.875rem;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-inline: auto;
+}
+.pageFeedback:has(p) {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-field);
+  background: var(--color-surface);
+  pointer-events: auto;
+}
+.pageFeedback > div {
+  min-width: 0;
+}
+.pageFeedback > button {
+  flex-shrink: 0;
+}
+.pageFeedback p {
+  margin: 0;
+  text-wrap: pretty;
+}

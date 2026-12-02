@@ -1,0 +1,227 @@
+.overlay {
+  position: fixed;
+  z-index: var(--z-overlay);
+  inset: 0;
+  background: var(--color-overlay);
+}
+.dialog {
+  position: fixed;
+  z-index: var(--z-dialog);
+  top: 50%;
+  left: 50%;
+  width: min(32rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  transform: translate(-50%, -50%);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: var(--space-6);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+.title {
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+.description {
+  margin-top: var(--space-3);
+  color: var(--color-text-muted);
+}
+.body {
+  margin-top: var(--space-6);
+}
+@media (max-width: 40rem) {
+  .dialog {
+    top: auto;
+    bottom: max(var(--space-4), env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    padding: var(--space-5);
+  }
+}
+
+.topRow,
+.handle {
+  display: none;
+}
+.account-confirm,
+.account-detail {
+  width: min(30rem, calc(100vw - 2rem));
+  padding: 1.5rem 2rem 2rem;
+  border-radius: 1.75rem;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+.account-detail {
+  padding-inline: 1.75rem;
+}
+.account-detail[data-size='phone'] {
+  width: min(32.5rem, calc(100vw - 2rem));
+}
+.account-detail[data-size='card'] .topRow {
+  justify-content: center;
+}
+.account-detail[data-size='card'] {
+  padding-top: 4rem;
+  width: min(28.75rem, calc(100vw - 2rem));
+}
+.account-confirm .topRow,
+.account-detail .topRow {
+  display: flex;
+  align-items: center;
+  min-height: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+.account-detail .topRow {
+  min-height: 2.75rem;
+}
+.account-confirm .close,
+.account-detail .close {
+  position: absolute;
+  top: 1.5rem;
+  right: 2rem;
+  width: 2.5rem;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  background: var(--color-surface-muted);
+  color: var(--color-link);
+}
+.account-confirm .header {
+  justify-content: center;
+  text-align: center;
+}
+.account-confirm .title {
+  font-size: 1.875rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+.account-detail .title {
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+.account-detail[data-size='card'] .title {
+  font-size: 1.625rem;
+}
+.account-confirm .description {
+  text-align: center;
+  margin-top: 0.625rem;
+}
+.account-detail .description {
+  margin-top: 0.5rem;
+}
+.account-confirm .body,
+.account-detail .body {
+  margin-top: 1.5rem;
+}
+.leadingIcon {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.875rem;
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+}
+.leadingIcon svg {
+  width: 1.375rem;
+  height: 1.375rem;
+}
+.account-detail[data-size='phone'] .leadingIcon {
+  background: var(--color-accent-soft);
+  color: var(--color-link);
+}
+.account-menu {
+  line-height: var(--account-copy-line-height);
+  top: max(0.5rem, env(safe-area-inset-top));
+  bottom: auto;
+  left: 0.5rem;
+  transform: none;
+  width: calc(100vw - 1rem);
+  max-height: calc(100dvh - 1rem);
+  border-radius: 1.75rem;
+  padding: 1rem 1.25rem 1.25rem;
+}
+.account-menu .topRow {
+  display: flex;
+  min-height: 2.3125rem;
+  align-items: center;
+}
+.account-menu .close {
+  position: absolute;
+  right: 1.25rem;
+  top: 0.875rem;
+  color: var(--color-link);
+}
+.account-menu .body {
+  margin-top: 0.5rem;
+}
+@media (max-width: 40rem) {
+  .account-confirm,
+  .account-detail {
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    transform: none;
+    max-height: calc(100dvh - max(0.5rem, env(safe-area-inset-top)));
+    border-radius: 1.75rem 1.75rem 0 0;
+    padding: 0.75rem 1.25rem max(2.125rem, env(safe-area-inset-bottom));
+  }
+  .account-detail[data-size='phone'],
+  .account-detail[data-size='card'] {
+    width: 100%;
+  }
+  .account-detail[data-size='card'] {
+    padding-top: 0.75rem;
+  }
+  .account-detail[data-size='card'] .close {
+    display: none;
+  }
+  .handle {
+    display: block;
+    width: 2.25rem;
+    height: 0.3125rem;
+    margin: 0 auto 1.25rem;
+    border-radius: var(--radius-pill);
+    background: var(--color-border);
+  }
+  .account-confirm .title,
+  .account-detail .title,
+  .account-detail[data-size='card'] .title {
+    font-size: 1.5rem;
+  }
+  .account-confirm .description,
+  .account-detail .description {
+    font-size: 0.9375rem;
+  }
+  .account-confirm .close,
+  .account-detail .close {
+    top: 2.25rem;
+    right: 1.25rem;
+  }
+  .account-confirm .topRow,
+  .account-detail .topRow {
+    margin-bottom: 1.25rem;
+  }
+  .account-confirm .body,
+  .account-detail .body {
+    margin-top: 1.25rem;
+  }
+  [data-hide-mobile-close] .topRow,
+  [data-hide-mobile-close] .close {
+    display: none;
+  }
+  .account-menu {
+    top: max(0.5rem, env(safe-area-inset-top));
+    bottom: auto;
+    transform: none;
+    padding: 1rem 1.25rem 1.25rem;
+  }
+}

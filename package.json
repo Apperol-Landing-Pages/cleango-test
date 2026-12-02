@@ -1,0 +1,28 @@
+{
+  "name": "hushvpn",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=24.22.3 <25",
+    "pnpm": "11.25.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @hushvpn/web dev",
+    "build": "pnpm --filter @hushvpn/web build",
+    "start": "pnpm --filter @hushvpn/web start",
+    "icons:generate": "pnpm --filter @hushvpn/web icons:generate",
+    "lint": "pnpm --filter @hushvpn/web lint",
+    "typecheck": "pnpm --filter @hushvpn/web typecheck",
+    "test": "pnpm --filter @hushvpn/web test",
+    "test:e2e": "pnpm --filter @hushvpn/web test:e2e",
+    "storybook": "pnpm --filter @hushvpn/web storybook",
+    "storybook:build": "pnpm --filter @hushvpn/web storybook:build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "repo:check": "node scripts/check-repository.mjs",
+    "check": "pnpm repo:check && pnpm format:check && pnpm lint && pnpm typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "prettier": "3.10.1"
+  }
+}

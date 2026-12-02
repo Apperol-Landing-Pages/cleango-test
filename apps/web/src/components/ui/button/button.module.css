@@ -1,0 +1,107 @@
+.button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 3.125rem;
+  padding: 0.8125rem var(--space-6);
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-base);
+  font-weight: 600;
+  line-height: 1.375;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    background-color var(--motion-fast),
+    border-color var(--motion-fast),
+    color var(--motion-fast);
+}
+.content {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+.primary {
+  background: var(--color-action);
+  color: var(--color-on-action);
+}
+.primary:hover:not(:disabled) {
+  background: var(--color-action-hover);
+}
+.secondary {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+.secondary:hover:not(:disabled) {
+  background: var(--color-surface-muted);
+}
+.danger {
+  background: var(--color-surface);
+  border-color: var(--color-danger);
+  color: var(--color-danger);
+}
+.danger:hover:not(:disabled) {
+  background: var(--color-danger-soft);
+}
+.danger-solid {
+  background: var(--color-danger-confirm-background);
+  border-color: var(--color-danger-confirm-text);
+  color: var(--color-danger-confirm-text);
+}
+.danger-solid:hover:not(:disabled) {
+  background: var(--color-danger-confirm-hover);
+}
+.ghost {
+  color: var(--color-text);
+  background: transparent;
+}
+.ghost:hover:not(:disabled) {
+  background: var(--color-surface-muted);
+}
+.button:active:not(:disabled) {
+  filter: brightness(0.94);
+}
+.button:disabled {
+  opacity: 0.55;
+}
+.button[data-pending] {
+  opacity: 1;
+}
+.button[data-pending] .content {
+  opacity: 0;
+}
+.progress {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+.sm {
+  min-height: 2.75rem;
+  padding: var(--space-2) var(--space-4);
+}
+.lg {
+  min-height: 3.5rem;
+  padding: var(--space-4) var(--space-8);
+}
+.icon {
+  width: 2.75rem;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: var(--space-2);
+}
+.icon svg {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+@media (forced-colors: active) {
+  .button {
+    border-color: ButtonText;
+  }
+}
