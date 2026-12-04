@@ -1,0 +1,838 @@
+{
+  "terms": {
+    "title": "Terms of Use",
+    "effectiveDate": "4 December 2026",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "These Terms of Use (“Terms”) govern your use of HushVPN, a virtual private network (VPN) service available through the website hush-vpn.com and the HushVPN apps for iOS and Android (together, the “Service”)."
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "1. Who we are",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Service is operated by FINDORPHINE LIMITED, a company registered in Cyprus under Company No. HE496882, with its registered office at Agias Fylaxeos 137, TSIARTAS COURT, 1st Floor, 3083 Limassol, Cyprus (“HushVPN”, “we”, “us”, “our”). By using the Service you enter into an agreement with FINDORPHINE LIMITED."
+          },
+          {
+            "type": "paragraph",
+            "text": "Contact: support@hush-vpn.com · +357 99 039 359."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "2. Acceptance and eligibility",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "2.1. By making a purchase, activating an access key or otherwise using the Service, you agree to these Terms, our Privacy Policy and our Refund Policy. If you do not agree, do not use the Service."
+          },
+          {
+            "type": "paragraph",
+            "text": "2.2. You must be at least 16 years old to use the Service. If you are under 18, or under the age of majority where you live, you may use the Service only with the permission and supervision of a parent or legal guardian, who accepts these Terms on your behalf."
+          },
+          {
+            "type": "paragraph",
+            "text": "2.3. You are responsible for making sure that using a VPN is lawful where you are. Some countries restrict or prohibit VPN services. We do not offer the Service in countries where we are not allowed to, and you must not use it where doing so is against the law."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "3. The Service",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "3.1. HushVPN routes your device’s internet traffic through an encrypted tunnel to one of our VPN servers, so that websites and networks you connect to see the server’s IP address instead of yours. The Service currently uses the IKEv2/IPsec protocol. We may add or replace protocols (for example, WireGuard) and retire older ones to keep the Service secure and fast."
+          },
+          {
+            "type": "paragraph",
+            "text": "3.2. Depending on your device and app version, the Service may also include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Kill switch — blocks your device’s internet traffic if the VPN connection drops, where your operating system supports it;",
+              "Wi-Fi Auto Protect — turns on the VPN automatically when you join a public or untrusted Wi-Fi network;",
+              "Wi-Fi Security — checks the Wi-Fi network you are connected to for common security weaknesses;",
+              "Identity Guard — helps you check whether your details appear in known data breaches;",
+              "Link Safety — helps you check whether a link is known to be unsafe."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "3.3. What a VPN does not do. A VPN encrypts traffic between your device and our server and hides your IP address from the sites you visit. It does not make you anonymous, does not protect you from malware, phishing or scams on its own, and does not stop websites or services from identifying you when you sign in to them or through cookies and similar technologies. Security features in section 3.2 are tools to help you, not guarantees: they may not detect every risk."
+          },
+          {
+            "type": "paragraph",
+            "text": "3.4. Server locations. We provide servers in several countries. The list of locations may change. Server location does not guarantee access to any particular website, app or content, and you are responsible for complying with the terms of third-party services you use through the Service."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "4. Access key",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "4.1. After you buy a subscription on our website, we send a 16-character access key to the email address you used at checkout. You use this key to activate the Service in the HushVPN apps. If you subscribe in the iOS or Android app, access is linked to your App Store or Google Play subscription."
+          },
+          {
+            "type": "paragraph",
+            "text": "4.2. One subscription can be used on up to 5 devices at the same time."
+          },
+          {
+            "type": "paragraph",
+            "text": "4.3. Your access key works like a password. Keep it confidential and do not share it with people outside your household. You are responsible for activity under your key, unless the law says otherwise. If you think someone else has your key, contact us and we will issue a new one."
+          },
+          {
+            "type": "paragraph",
+            "text": "4.4. If you lose your key, contact support from the email address you used at checkout and we will send it again."
+          },
+          {
+            "type": "paragraph",
+            "text": "4.5. Your key is personal. You may not sell, publish or transfer it."
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "5. Plans, purchases and payments",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "5.1. Paid service. HushVPN is a paid service; there is no free version. What is included in each plan is described before you buy."
+          },
+          {
+            "type": "paragraph",
+            "text": "5.2. Free trial and automatic renewal. A subscription may start with a free trial (for example, 7 days). Unless you cancel before the trial ends, you will be charged the regular price shown at checkout when the trial ends, and the subscription then renews automatically for consecutive billing periods (for example, monthly), with a charge at the start of each period until you cancel. The price, billing period, trial length and renewal price are shown to you before you start the trial or pay. Special offers may have their own price and period, which are shown before you buy."
+          },
+          {
+            "type": "paragraph",
+            "text": "5.3. Where you buy. You can buy a subscription:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "on our website — sold by Paddle as described in section 6;",
+              "in the iOS app through the Apple App Store — billed by Apple under Apple’s terms;",
+              "in the Android app through Google Play — billed by Google under Google Play’s terms."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Your subscription is managed, cancelled and refunded through the channel where you bought it. Prices and plans in the apps may differ from prices on our website."
+          },
+          {
+            "type": "paragraph",
+            "text": "5.4. Prices and taxes. Prices are shown before purchase. Sales tax or VAT is calculated according to your location and shown at checkout. We may change prices for future billing periods; we will tell you in advance, as required by law, and you may cancel before the new price applies."
+          }
+        ]
+      },
+      {
+        "id": "section-6",
+        "title": "6. Website purchases — Paddle is our reseller and Merchant of Record",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns."
+          },
+          {
+            "type": "paragraph",
+            "text": "6.1. When you buy on our website, you buy from Paddle (Paddle.com Market Limited and its affiliates), which processes the payment, collects any applicable taxes and issues your receipt or invoice. Your purchase is also subject to the Paddle Buyer Terms. We license the Service to you."
+          },
+          {
+            "type": "paragraph",
+            "text": "6.2. Website charges appear on your card or bank statement as PADDLE.NET* FINDORPHIN (or a similar description)."
+          },
+          {
+            "type": "paragraph",
+            "text": "6.3. For questions about a website charge, a receipt or a refund, you can contact Paddle at paddle.net or contact us (section 1)."
+          },
+          {
+            "type": "paragraph",
+            "text": "6.4. Purchases made through the Apple App Store or Google Play are not processed by Paddle."
+          }
+        ]
+      },
+      {
+        "id": "section-7",
+        "title": "7. Cancellation",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "7.1. Website subscriptions: cancel at any time through paddle.net, via the link in your purchase confirmation email, or by contacting support@hush-vpn.com."
+          },
+          {
+            "type": "paragraph",
+            "text": "7.2. App Store subscriptions: cancel in your Apple Account subscription settings."
+          },
+          {
+            "type": "paragraph",
+            "text": "7.3. Google Play subscriptions: cancel in Google Play → Payments & subscriptions."
+          },
+          {
+            "type": "paragraph",
+            "text": "7.4. To avoid being charged after a free trial, cancel before the trial ends (for app store trials, at least 24 hours before it ends). Cancellation takes effect at the end of the current trial or billing period: you keep access until then and will not be charged again. Deleting the app does not cancel a subscription."
+          }
+        ]
+      },
+      {
+        "id": "section-8",
+        "title": "8. Acceptable use",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Service is for lawful personal use. You must not use the Service, directly or by allowing others to, to:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "break any law or regulation, or encourage or help others to do so;",
+              "create, store, send or access child sexual abuse material, or any content that exploits or endangers children;",
+              "send spam, unsolicited bulk messages or run phishing campaigns;",
+              "attack, scan, probe or gain unauthorised access to any system, network or account, including denial-of-service attacks, port scanning, brute-force attempts and vulnerability exploitation;",
+              "create, distribute or control malware, botnets or other harmful code;",
+              "commit fraud, identity theft, payment fraud or impersonation;",
+              "download, upload or share content that infringes copyright or other intellectual property rights, including through peer-to-peer file sharing;",
+              "harass, threaten or harm others, or share content that promotes violence or terrorism;",
+              "evade sanctions, export controls or other restrictions that apply to you;",
+              "resell, rent or share the Service, run it as a proxy or VPN service for others, or use it for commercial traffic without our written permission;",
+              "interfere with the Service or other users, overload our servers, or try to get around device limits, access controls or security measures;",
+              "reverse engineer or copy the apps, except where the law allows."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "section-9",
+        "title": "9. How we enforce these Terms",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "9.1. We do not log your browsing activity or connection history (see our Privacy Policy). To protect the Service and other users, we use automated, network-level measures that do not require monitoring individual users, such as blocking ports commonly used for spam (for example, port 25), rate limiting, and blocking traffic patterns typical of attacks."
+          },
+          {
+            "type": "paragraph",
+            "text": "9.2. If we receive a credible abuse report or detect a breach of section 8, or if you exceed the device limit, we may suspend or disable your access key, with notice where appropriate. If your access is disabled for a serious breach of section 8, you are not entitled to a refund for the remaining billing period, unless the law requires otherwise."
+          }
+        ]
+      },
+      {
+        "id": "section-10",
+        "title": "10. Requests from authorities",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Because we do not keep logs of your online activity, IP addresses or connection times, we have no such information to provide in response to requests from courts or authorities. We comply with valid legal obligations that apply to us, and we only disclose the limited account and payment data we hold (see our Privacy Policy) when the law requires us to."
+          }
+        ]
+      },
+      {
+        "id": "section-11",
+        "title": "11. Intellectual property",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "We or our licensors own the Service, including the apps, software, design and trademarks. We grant you a limited, personal, non-exclusive, non-transferable and revocable licence to use the Service on your devices in line with these Terms and your plan."
+          }
+        ]
+      },
+      {
+        "id": "section-12",
+        "title": "12. Third-party services",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Service uses third-party services for payments (Paddle, Apple, Google), server hosting (DigitalOcean and Vultr), analytics, attribution, subscription management, crash reporting and support. Their use of your data is described in our Privacy Policy. The Service does not control third-party websites or apps you access through it."
+          }
+        ]
+      },
+      {
+        "id": "section-13",
+        "title": "13. Availability and changes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "13.1. We work to keep the Service available, fast and secure, but we do not guarantee that it will be uninterrupted, error-free, available in every location or on every network, or that it will reach any particular speed. Speed depends on your connection, device, distance to the server and other factors."
+          },
+          {
+            "type": "paragraph",
+            "text": "13.2. We may change, add or remove features, protocols or server locations for legal, security, technical or product reasons. Where a change materially affects something you have paid for, we will tell you in advance and, where required by law, you may end your contract and receive a proportionate refund."
+          }
+        ]
+      },
+      {
+        "id": "section-14",
+        "title": "14. Suspension and termination",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "14.1. You can stop using the Service at any time. To stop future charges, cancel your subscription (section 7)."
+          },
+          {
+            "type": "paragraph",
+            "text": "14.2. We may suspend or end your access, with notice where appropriate, if you materially breach these Terms, fail to pay, use the Service fraudulently, create a security risk, breach section 8, or where we are required to by law."
+          }
+        ]
+      },
+      {
+        "id": "section-15",
+        "title": "15. Disclaimer",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Except as stated in these Terms, and to the extent permitted by law, the Service is provided “as is” and “as available”. We do not promise that the Service will make you anonymous, keep you safe from every online threat, or give you access to any specific content."
+          }
+        ]
+      },
+      {
+        "id": "section-16",
+        "title": "16. Limitation of liability",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "16.1. To the extent permitted by law, we are not liable for indirect or consequential losses, loss of profit, loss of data or business interruption, or for the content, products or services of third parties you access through the Service."
+          },
+          {
+            "type": "paragraph",
+            "text": "16.2. To the extent permitted by law, our total liability to you is limited to the greater of the amount you paid for the Service in the 12 months before the claim or EUR 100."
+          },
+          {
+            "type": "paragraph",
+            "text": "16.3. Nothing in these Terms limits liability that cannot be limited by law, including for death or personal injury caused by negligence, or for fraud."
+          }
+        ]
+      },
+      {
+        "id": "section-17",
+        "title": "17. Your consumer rights",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If you are a consumer, nothing in these Terms affects your mandatory rights under the law of the country where you live, including rights relating to digital content and services, withdrawal and refunds. If these Terms conflict with those rights, those rights prevail."
+          }
+        ]
+      },
+      {
+        "id": "section-18",
+        "title": "18. Governing law and disputes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "These Terms are governed by the laws of the Republic of Cyprus. This does not deprive you of the protection of mandatory consumer law in your country of residence, and you may bring proceedings in the courts of your country of residence where the law allows. Before starting a formal dispute, please contact us so we can try to resolve the issue."
+          }
+        ]
+      },
+      {
+        "id": "section-19",
+        "title": "19. Changes to these Terms",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "We may update these Terms for legal, regulatory, security or product reasons. We will tell you about material changes in advance by email or in the app. If you continue to use the Service after the changes take effect, you accept the updated Terms. If you do not agree, you may cancel your subscription and stop using the Service before the changes take effect."
+          }
+        ]
+      },
+      {
+        "id": "section-20",
+        "title": "20. Contact",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FINDORPHINE LIMITED, Company No. HE496882 Registered office: Agias Fylaxeos 137, TSIARTAS COURT, 1st Floor, 3083 Limassol, Cyprus Email: support@hush-vpn.com · Phone: +357 99 039 359 Website: hush-vpn.com"
+          }
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "effectiveDate": "4 December 2026",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "This Privacy Policy explains what personal data is processed when you use HushVPN — our website hush-vpn.com, the HushVPN apps for iOS and Android and our VPN servers (the “Service”)."
+      },
+      {
+        "type": "paragraph",
+        "text": "In short: HushVPN is a no-logs VPN. We do not record what you do online while connected to the VPN. We only process the small amount of data we need to sell you a subscription, deliver your access key, run the apps and keep the Service working."
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "1. Who is responsible for your data",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The controller of your personal data is FINDORPHINE LIMITED, Company No. HE496882, registered office: Agias Fylaxeos 137, TSIARTAS COURT, 1st Floor, 3083 Limassol, Cyprus (“we”, “us”)."
+          },
+          {
+            "type": "paragraph",
+            "text": "Privacy contact: support@hush-vpn.com — please mark your message “Privacy Request”. Phone: +357 99 039 359. We have not appointed a Data Protection Officer."
+          },
+          {
+            "type": "paragraph",
+            "text": "Paddle.com, which sells our website subscriptions as reseller and Merchant of Record, and Apple and Google, which sell in-app subscriptions, are separate controllers for the payment data they collect (see section 6)."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "2. Our no-logs policy",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "When you are connected to HushVPN, we do not collect, log or store:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the websites you visit, apps you use or content you view;",
+              "your DNS queries;",
+              "the content of your traffic;",
+              "your original (real) IP address;",
+              "the VPN IP address assigned to you;",
+              "the time you connect or disconnect, or how long your sessions last;",
+              "the amount of data you transfer;",
+              "any record that links your access key or device to any of the above."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "To route your traffic, our VPN servers must use your device’s IP address while you are connected. This happens only in the server’s working memory, is not written to disk or logs, and is discarded when the connection ends."
+          },
+          {
+            "type": "paragraph",
+            "text": "We monitor aggregate, anonymous server statistics — for example, total load and total bandwidth on each server — to keep the network running. These statistics are not linked to any user, access key or device."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "3. What data we do process",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              ["Category", "Examples", "Source"],
+              [
+                "Purchase data",
+                "Email address used at checkout, plan, subscription status, trial and renewal dates, price, country, transaction IDs",
+                "You, Paddle, Apple, Google"
+              ],
+              [
+                "Access key",
+                "Your 16-character access key (stored in a protected form) and its status",
+                "Generated by us"
+              ],
+              [
+                "Device data for the 5-device limit",
+                "A random device identifier generated by the app, device type and operating system, number of devices activated",
+                "Your device"
+              ],
+              [
+                "App and technical data",
+                "App version, language, crash and error reports, advertising identifiers where you allow them",
+                "Your device"
+              ],
+              [
+                "Analytics and attribution data",
+                "Screens viewed and actions in the app or on our website (for example, “connected”, “opened settings” — never which sites you visit), how you found us (for example, an ad campaign), cookie data where you consent",
+                "Your device, analytics and attribution partners"
+              ],
+              [
+                "Feature data",
+                "Data you choose to check with Identity Guard or Link Safety (see section 4)",
+                "You"
+              ],
+              [
+                "Support data",
+                "Messages you send us and your email address",
+                "You"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "We do not receive your full card number. Payment details are processed by Paddle, Apple or Google."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "4. Security features",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Kill switch, Wi-Fi Auto Protect and Wi-Fi Security work on your device. To recognise the Wi-Fi network you are connected to and check its security settings, the app may need access to Wi-Fi information, and on some devices your operating system requires location permission for this. This information is processed on your device and is not sent to us.",
+              "Identity Guard. When you check whether your details (for example, your email address) appear in known data breaches, the details you enter are sent securely to our servers or to a specialised breach-monitoring provider only to run the check. They are not stored after the check, are not used for marketing and are not linked to your VPN activity. If you turn on ongoing monitoring, we keep the details you add only while monitoring is on.",
+              "Link Safety. When you check a link, the link is sent securely to our servers or to a URL-reputation provider only to check it against lists of known unsafe sites. Checked links are not stored and are not linked to your access key or your VPN activity."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "5. Why we use your data and our legal bases",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              ["Purpose", "Legal basis (GDPR)"],
+              [
+                "Provide the VPN and its features, deliver and verify your access key, apply the 5-device limit",
+                "Performance of our contract with you"
+              ],
+              [
+                "Manage subscriptions and purchases (together with Paddle, Apple or Google)",
+                "Performance of our contract with you"
+              ],
+              [
+                "Send service emails, such as your access key, renewal or price-change notices",
+                "Performance of contract; legal obligation"
+              ],
+              [
+                "Customer support",
+                "Performance of contract; legitimate interests in resolving requests"
+              ],
+              [
+                "Keep the Service secure, prevent fraud and abuse, enforce our Terms",
+                "Legitimate interests in protecting our users and the Service; legal obligation"
+              ],
+              [
+                "Analytics to understand and improve the apps and website, in aggregated or pseudonymised form where possible",
+                "Legitimate interests in improving the Service; consent where required for cookies, advertising identifiers and similar technologies"
+              ],
+              [
+                "Measure advertising campaigns and send marketing emails",
+                "Consent (you can withdraw it at any time); legitimate interests for similar products where the law allows"
+              ],
+              [
+                "Keep accounting, tax and transaction records; respond to authorities",
+                "Legal obligation"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "We do not use your data for automated decision-making that produces legal or similarly significant effects on you."
+          }
+        ]
+      },
+      {
+        "id": "section-6",
+        "title": "6. Who we share data with",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "We share personal data only as needed for the purposes above:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Paddle (Paddle.com Market Limited and its affiliates) — our reseller and Merchant of Record for website purchases. Paddle processes payments, taxes, receipts, invoices, refunds and subscription billing as an independent controller under its own privacy notice: paddle.com/legal/privacy.",
+              "Apple and Google — for purchases made through the App Store or Google Play, under their own privacy policies.",
+              "Server hosting providers — DigitalOcean and Vultr, which provide the data centres and infrastructure our VPN servers run on. Because we do not log user activity, no activity logs are stored on their infrastructure.",
+              "Service providers (processors) acting on our instructions: product analytics (Amplitude), attribution and marketing measurement (AppsFlyer), subscription management (Apphud), Google Firebase (for example, crash reporting and app infrastructure), email delivery (for access keys and service emails), security-check providers for Identity Guard and Link Safety, and customer support tools. These providers never receive your VPN browsing activity.",
+              "Professional advisers such as lawyers, auditors and accountants.",
+              "Authorities, courts and law enforcement where required by law. Because of our no-logs policy, we cannot provide information about your online activity, IP addresses or connection times, as we do not have it.",
+              "A buyer or successor if our business is reorganised, sold or merged, subject to this Policy."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "We do not sell your personal data, and we have no advertising in our apps."
+          }
+        ]
+      },
+      {
+        "id": "section-7",
+        "title": "7. Server locations and international transfers",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Our VPN servers are located in several countries, including Germany, the United States, Canada, the United Kingdom, the Netherlands, Singapore, India and Australia. When you connect to a server, your traffic passes through that country, but under our no-logs policy no record of it is kept there."
+          },
+          {
+            "type": "paragraph",
+            "text": "Some of our providers are based in or process data outside the European Economic Area, for example in the United States. Where we transfer personal data outside the EEA or the UK, we use appropriate safeguards: an adequacy decision of the European Commission (for example, the EU–U.S. Data Privacy Framework for certified companies), the European Commission’s Standard Contractual Clauses, or, for UK data, the UK International Data Transfer Agreement or Addendum. You can ask us for more information about these safeguards."
+          }
+        ]
+      },
+      {
+        "id": "section-8",
+        "title": "8. How long we keep data",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              ["Data", "Retention"],
+              [
+                "VPN activity (sites, DNS, IP addresses, timestamps, traffic)",
+                "Not collected"
+              ],
+              [
+                "Access key, purchase email and device data",
+                "While your subscription is active and for up to 90 days after it ends, so you can resubscribe or contact support; then deleted"
+              ],
+              [
+                "Transaction and subscription records",
+                "As long as required by accounting and tax law (usually 6 years after the end of the financial year)"
+              ],
+              [
+                "Identity Guard and Link Safety checks",
+                "Not stored after the check; ongoing monitoring data — while monitoring is on"
+              ],
+              ["Support messages", "Up to 2 years after the request is closed"],
+              [
+                "Analytics and attribution data",
+                "Up to 26 months, then deleted or anonymised"
+              ],
+              [
+                "Marketing consent records",
+                "As long as the consent is valid and for the period needed to prove it"
+              ],
+              [
+                "Backups",
+                "Overwritten in regular deletion cycles, usually within 90 days"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "section-9",
+        "title": "9. Your rights",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Depending on where you live, you have the right to:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "access your personal data and receive a copy;",
+              "rectify inaccurate or incomplete data;",
+              "erase your data (“right to be forgotten”);",
+              "restrict processing;",
+              "data portability — receive your data in a commonly used format or have it sent to another provider;",
+              "object to processing based on legitimate interests, and to direct marketing at any time;",
+              "withdraw consent at any time, without affecting processing before withdrawal;",
+              "lodge a complaint with a supervisory authority. In Cyprus this is the Commissioner for Personal Data Protection (dataprotection.gov.cy); you can also contact the authority in your country of residence."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "To exercise your rights, email support@hush-vpn.com from the address you used at checkout. We will respond within one month; we may extend this by two further months for complex requests and will tell you if we do. We may ask you to confirm your identity, for example by confirming your access key."
+          }
+        ]
+      },
+      {
+        "id": "section-10",
+        "title": "10. Security",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "We use appropriate technical and organisational measures to protect your data, including encryption of VPN traffic, encryption in transit for our apps and website, access controls and limiting access to staff and providers who need it. No system is completely secure, so please keep your access key and email account safe."
+          }
+        ]
+      },
+      {
+        "id": "section-11",
+        "title": "11. Cookies, SDKs and similar technologies",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Our website uses cookies, and our apps use software development kits (SDKs) and device identifiers, for these purposes:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Strictly necessary — security, checkout and remembering your choices; always on.",
+              "Analytics — to understand how the website and apps are used.",
+              "Marketing and attribution — to measure advertising."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "We use analytics and marketing cookies and identifiers only with your consent where the law requires it. On the website you can give or change consent in the cookie banner. On iOS, we ask for permission before tracking under Apple’s App Tracking Transparency; on Android you can reset or limit your advertising ID in device settings. These SDKs never see the websites you visit through the VPN."
+          }
+        ]
+      },
+      {
+        "id": "section-12",
+        "title": "12. Children",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "The Service is not intended for children under 16. Users under 18 may use the Service only with the consent of a parent or guardian. If you believe a child under 16 has given us personal data, contact us and we will delete it."
+          }
+        ]
+      },
+      {
+        "id": "section-13",
+        "title": "13. Changes to this Policy",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "We may update this Policy when our practices or the law change. We will tell you about material changes by email or in the app before they take effect and will ask for your consent where required. We will never change our no-logs policy for existing data without telling you first."
+          }
+        ]
+      },
+      {
+        "id": "section-14",
+        "title": "14. Contact",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FINDORPHINE LIMITED, Company No. HE496882 Registered office: Agias Fylaxeos 137, TSIARTAS COURT, 1st Floor, 3083 Limassol, Cyprus Email: support@hush-vpn.com · Phone: +357 99 039 359"
+          }
+        ]
+      }
+    ]
+  },
+  "refund": {
+    "title": "Refund Policy",
+    "effectiveDate": "4 December 2026",
+    "intro": [
+      {
+        "type": "paragraph",
+        "text": "This Refund Policy applies to HushVPN, a service operated by FINDORPHINE LIMITED (Company No. HE496882, registered office: Agias Fylaxeos 137, TSIARTAS COURT, 1st Floor, 3083 Limassol, Cyprus)."
+      },
+      {
+        "type": "paragraph",
+        "text": "How you get a refund depends on where you bought your subscription."
+      }
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "title": "1. Purchases on our website (hush-vpn.com)",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders. Paddle provides all customer service inquiries and handles returns."
+          },
+          {
+            "type": "heading",
+            "text": "14-day money-back guarantee"
+          },
+          {
+            "type": "paragraph",
+            "text": "If you are not satisfied for any reason, you can request a full refund within 14 days of the date of any payment made on our website. You do not need to give a reason, and the guarantee applies even if you have used the Service. This includes the first payment after a free trial and each renewal payment."
+          },
+          {
+            "type": "heading",
+            "text": "Free trial"
+          },
+          {
+            "type": "paragraph",
+            "text": "If you start a free trial, you are not charged during the trial. To avoid being charged, cancel before the trial ends. If you forget and are charged, you can still request a full refund within 14 days of that payment."
+          },
+          {
+            "type": "heading",
+            "text": "How to request a refund"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Through Paddle: go to paddle.net, find your order using the email you used to pay, and request a refund; or",
+              "Through us: email support@hush-vpn.com from the email you used to pay. We will pass your request to Paddle."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Refunds are processed by Paddle to the original payment method and usually appear within 5–10 business days, depending on your bank or card issuer. After a refund of a subscription payment, the subscription is cancelled and your access key stops working when the refund is processed."
+          },
+          {
+            "type": "heading",
+            "text": "After 14 days"
+          },
+          {
+            "type": "paragraph",
+            "text": "After 14 days, payments are generally non-refundable. We will still refund website payments where required by law, and in cases such as duplicate charges, charges you did not authorise, or where you were unable to use the Service because of a problem on our side that we could not fix."
+          }
+        ]
+      },
+      {
+        "id": "section-2",
+        "title": "2. Purchases in the iOS app (Apple App Store)",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Purchases made in the iOS app are billed by Apple. We cannot issue refunds for them. Request a refund from Apple at reportaproblem.apple.com. Apple decides on these requests under its own policies."
+          }
+        ]
+      },
+      {
+        "id": "section-3",
+        "title": "3. Purchases in the Android app (Google Play)",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Purchases made in the Android app are billed by Google. Request a refund through Google Play (see Google Play refund help). Google decides on these requests under its own policies; you can also contact us and we will help where Google allows us to."
+          }
+        ]
+      },
+      {
+        "id": "section-4",
+        "title": "4. Cancelling is different from a refund",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Cancelling stops future renewals. Your access continues until the end of the trial or billing period you have already paid for. Cancelling does not by itself refund a payment. To cancel:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "website: at paddle.net, via the link in your purchase confirmation email, or by emailing support@hush-vpn.com;",
+              "iOS: Apple Account → Subscriptions;",
+              "Android: Google Play → Payments & subscriptions."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Deleting the app does not cancel your subscription."
+          }
+        ]
+      },
+      {
+        "id": "section-5",
+        "title": "5. Your legal rights",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "This policy is in addition to your rights under consumer protection law and does not limit them."
+          }
+        ]
+      },
+      {
+        "id": "section-6",
+        "title": "6. Before you dispute a charge",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "If you do not recognise a charge from PADDLE.NET* FINDORPHIN or have a problem with a payment, please contact us or Paddle first. We will help you quickly, usually faster than a dispute with your bank."
+          }
+        ]
+      },
+      {
+        "id": "section-7",
+        "title": "7. Contact",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "FINDORPHINE LIMITED · Agias Fylaxeos 137, TSIARTAS COURT, 1st Floor, 3083 Limassol, Cyprus Email: support@hush-vpn.com · Phone: +357 99 039 359 Paddle buyer support: paddle.net"
+          }
+        ]
+      }
+    ]
+  }
+}
